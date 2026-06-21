@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user.litvast.techtrackclient.controller.OrganizationController" stylesheets="@../styles/organization-style.css">
+    <children>
+        <TabPane tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+            <tabs>
+                <Tab text="Компании">
+                    <content>
+                        <fx:include source="company-list.fxml" />
+                    </content>
+                </Tab>
+                <Tab text="Здания">
+                    <content>
+                        <fx:include source="building-list.fxml" />
+                    </content>
+                </Tab>
+                <Tab text="Этажи">
+                    <content>
+                        <fx:include source="building-floor-list.fxml" />
+                    </content>
+                </Tab>
+                <Tab text="Комнаты">
+                    <content>
+                        <fx:include source="room-list.fxml" />
+                    </content>
+                </Tab>
+                <Tab text="Оборудование в комнатах">
+                    <content>
+                        <fx:include source="room-equipment-list.fxml" />
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </children>
+</AnchorPane>

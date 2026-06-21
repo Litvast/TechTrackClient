@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane styleClass="profile-root" stylesheets="@../styles/profile-style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user.litvast.techtrackclient.controller.ProfileController">
+
+    <children>
+        <!-- Основной контейнер с отступами -->
+        <VBox layoutX="25" layoutY="25" spacing="25" AnchorPane.bottomAnchor="25" AnchorPane.leftAnchor="25" AnchorPane.rightAnchor="25" AnchorPane.topAnchor="25">
+
+            <!-- Заголовок страницы -->
+            <Label styleClass="profile-page-title" text="Профиль пользователя" />
+
+            <!-- Блок: Информация о пользователе -->
+            <AnchorPane prefHeight="106.0" prefWidth="334.0" styleClass="profile-info-pane">
+                <children>
+                    <VBox spacing="10" AnchorPane.leftAnchor="15" AnchorPane.topAnchor="15">
+                        <Label styleClass="profile-section-header" text="Учётная запись" />
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Имя пользователя:" />
+                            <Label fx:id="profileUsername" styleClass="profile-label-value" text="username" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Роль:" />
+                            <Label fx:id="profileRole" styleClass="profile-label-value" text="role" />
+                        </HBox>
+                        <HBox spacing="20" />
+                    </VBox>
+                </children>
+            </AnchorPane>
+
+            <!-- Блок: Сотрудник -->
+            <AnchorPane styleClass="profile-info-pane">
+                <children>
+                    <VBox spacing="10" AnchorPane.leftAnchor="15" AnchorPane.topAnchor="15">
+                        <Label styleClass="profile-section-header" text="Сотрудник" />
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="ФИО:" />
+                            <Label fx:id="profileEmployeeFullName" styleClass="profile-label-value" text="Full name" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Должность:" />
+                            <Label fx:id="profileEmployeePosition" styleClass="profile-label-value" text="Position" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Телефон:" />
+                            <Label fx:id="profileEmployeePhone" styleClass="profile-label-value" text="Phone number" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Email:" />
+                            <Label fx:id="profileEmployeeEmail" styleClass="profile-label-value" text="employee@email.com" />
+                        </HBox>
+                    </VBox>
+                </children>
+            </AnchorPane>
+
+            <!-- Блок: Компания -->
+            <AnchorPane styleClass="profile-info-pane">
+                <children>
+                    <VBox spacing="10" AnchorPane.leftAnchor="15" AnchorPane.topAnchor="15">
+                        <Label styleClass="profile-section-header" text="Компания" />
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Название:" />
+                            <Label fx:id="profileCompanyName" styleClass="profile-label-value" text="Company name" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="ИНН:" />
+                            <Label fx:id="profileCompanyInn" styleClass="profile-label-value" text="INN" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Адрес:" />
+                            <Label fx:id="profileCompanyAddress" styleClass="profile-label-value" text="Address" />
+                        </HBox>
+                        <HBox spacing="20">
+                            <Label styleClass="profile-label-key" text="Телефон:" />
+                            <Label fx:id="profileCompanyPhone" styleClass="profile-label-value" text="Company phone" />
+                        </HBox>
+                    </VBox>
+                </children>
+            </AnchorPane>
+            <Button onAction="#closeWindow" styleClass="profile-close-button" text="Закрыть" />
+        </VBox>
+    </children>
+</AnchorPane>

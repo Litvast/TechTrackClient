@@ -1,0 +1,98 @@
+.background-pane {
+    -fx-background-color: linear-gradient(to top left, #4fbeff, #7b99ab, #314f61);
+}
+.login-pane {
+    -fx-background-color: rgb(242, 242, 242, 0.7);
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgb(0, 0, 0, 0.2),
+        2,
+        0.2,
+        0,
+        2
+    );
+}
+.logo-label {
+    -fx-font-size: 18px;
+    -fx-font-family: 'Boncei Trial';
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.login-button {
+    -fx-background-color: rgb(79, 190, 255, 0.8);
+    -fx-text-fill: white;
+    -fx-border-color: #a6a6a6;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+.login-button:hover, .login-button:focused {
+    -fx-background-color: rgb(20, 169, 255, 0.9);
+    -fx-cursor: hand;
+}
+.register-button {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: rgb(49, 142, 196, 0.8);
+    -fx-border-color: #85afc7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+.register-button:hover, .register-button:focused {
+    -fx-background-color: rgb(166, 216, 245, 0.9);
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+}
+.heading-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #7a7a7a;
+    -fx-font-family: 'Calibri';
+}
+.main-text {
+    -fx-text-fill: rgb(41, 115, 158, 0.8);
+}
+.main-text-field {
+    -fx-background-color: rgb(255, 255, 255, 0.3);
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(
+                gaussian,
+                rgb(33, 107, 150, 0.2),
+                2,
+                0.5,
+                1,
+                1
+            );
+    -fx-border-color: rgb(153, 153, 153, 0.5);
+    -fx-border-weight: 1;
+    -fx-border-radius: 10;
+    -fx-text-fill: rgb(122, 122, 122, 0.8);
+}
+.main-text-field:focused {
+    -fx-background-color: rgb(255, 255, 255, 0.5);
+}
+.error-scroll-pane {
+    -fx-background-color: transparent;
+}
+.error-scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+.error-vbox {
+    -fx-background-color: transparent;
+    -fx-spacing: 5;
+}
+.error-pane {
+    -fx-background-color: rgb(204, 204, 204, 0.2);
+    -fx-background-radius: 0 10 10 0;
+    -fx-padding: 2, 2, 2, 2;
+    -fx-min-height: 55;
+}
+.error-pane > .label {
+    -fx-text-fill: rgb(207, 207, 207);
+}
+.info-successful-message {
+    -fx-text-fill: rgb(23, 143, 71, 0.8);
+}
+.info-error-message {
+    -fx-text-fill: rgb(143, 23, 23, 0.8);
+}

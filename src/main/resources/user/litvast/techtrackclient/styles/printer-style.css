@@ -1,0 +1,186 @@
+/* ===== Общий фон ===== */
+.background-pane {
+    -fx-background-color: linear-gradient(to top left, #4fbeff, #7b99ab, #314f61);
+}
+
+/* ===== Кнопки действий ===== */
+.action-button {
+    -fx-background-color: rgb(79, 190, 255, 0.3);
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-border-color: rgb(62, 150, 201, 0.4);
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 6 18 6 18;
+    -fx-cursor: hand;
+}
+.action-button:hover {
+    -fx-background-color: rgb(79, 190, 255, 0.5);
+}
+.action-button:disabled {
+    -fx-opacity: 0.4;
+    -fx-cursor: default;
+}
+
+/* ===== Пагинация ===== */
+.pagination-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgb(41, 115, 158, 0.8);
+    -fx-border-color: rgb(62, 150, 201, 0.3);
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 4 12 4 12;
+    -fx-cursor: hand;
+}
+.pagination-button:hover {
+    -fx-background-color: rgba(79, 190, 255, 0.2);
+}
+.pagination-button:disabled {
+    -fx-opacity: 0.4;
+    -fx-cursor: default;
+}
+
+/* ===== Поле поиска ===== */
+.filter-field {
+    -fx-background-color: rgb(255, 255, 255, 0.4);
+    -fx-background-radius: 10px;
+    -fx-border-color: rgb(153, 153, 153, 0.3);
+    -fx-border-radius: 10px;
+    -fx-text-fill: rgb(41, 115, 158, 0.8);
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 14px;
+    -fx-font-family: 'Calibri';
+    -fx-effect: dropshadow(gaussian, rgb(33, 107, 150, 0.15), 2, 0.5, 1, 1);
+}
+.filter-field:focused {
+    -fx-background-color: rgb(255, 255, 255, 0.6);
+    -fx-border-color: rgb(79, 190, 255, 0.6);
+}
+
+/* ===== Таблица ===== */
+.filtered-table {
+    -fx-background-color: rgb(242, 242, 242, 0.5);
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgb(0, 0, 0, 0.15), 2, 0.2, 0, 2);
+    -fx-border-color: rgb(62, 150, 201, 0.4);
+    -fx-border-radius: 10px;
+    -fx-padding: 0;
+}
+.filtered-table .column-header-background {
+    -fx-background-color: linear-gradient(to top left, #4fbeff, #7b99ab, #314f61);
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-background-insets: 0 0 1 0;
+}
+.filtered-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 0 1 0 0;
+}
+.filtered-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-font-family: 'Calibri';
+    -fx-padding: 8 12 8 12;
+    -fx-alignment: CENTER-LEFT;
+}
+.filtered-table .table-row-cell {
+    -fx-background-color: rgb(255, 255, 255, 0.3);
+    -fx-border-color: transparent;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 2 0 2 0;
+}
+.filtered-table .table-row-cell:odd {
+    -fx-background-color: rgb(79, 190, 255, 0.1);
+}
+.filtered-table .table-row-cell:hover {
+    -fx-background-color: rgb(79, 190, 255, 0.25);
+}
+.filtered-table .table-row-cell:selected {
+    -fx-background-color: rgb(41, 115, 158, 0.5);
+    -fx-background-insets: 0;
+}
+.filtered-table .table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+.filtered-table .table-cell {
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-font-size: 13px;
+    -fx-font-family: 'Calibri';
+    -fx-padding: 6 12 6 12;
+    -fx-border-color: transparent;
+    -fx-alignment: CENTER-LEFT;
+}
+.filtered-table .table-cell:selected {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+.filtered-table .scroll-bar {
+    -fx-background-color: rgba(242, 242, 242, 0.5);
+    -fx-background-radius: 5px;
+}
+.filtered-table .scroll-bar .thumb {
+    -fx-background-color: rgb(79, 190, 255, 0.5);
+    -fx-background-radius: 5px;
+}
+.filtered-table .scroll-bar .thumb:hover {
+    -fx-background-color: rgb(41, 115, 158, 0.7);
+}
+
+/* ===== Форма принтера ===== */
+.form-title {
+    -fx-text-fill: #314f61;
+    -fx-font-family: 'Calibri', sans-serif;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+.form-pane {
+    -fx-background-color: rgb(255, 255, 255, 0.5);
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0.2, 0, 2);
+    -fx-border-color: rgba(62, 150, 201, 0.2);
+    -fx-border-radius: 15px;
+    -fx-padding: 0 0 15 0;
+}
+.form-label {
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-font-family: 'Calibri', sans-serif;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.form-field, .form-combo, .form-datepicker {
+    -fx-background-color: rgb(255, 255, 255, 0.6);
+    -fx-background-radius: 8px;
+    -fx-border-color: rgb(153, 153, 153, 0.3);
+    -fx-border-radius: 8px;
+    -fx-padding: 5 10 5 10;
+    -fx-font-size: 14px;
+}
+.form-field:focused, .form-combo:focused, .form-datepicker:focused {
+    -fx-border-color: rgb(79, 190, 255, 0.6);
+    -fx-background-color: rgb(255, 255, 255, 0.8);
+}
+.form-save-button {
+    -fx-background-color: rgb(79, 190, 255, 0.5);
+    -fx-text-fill: white;
+    -fx-border-color: rgb(62, 150, 201);
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 8 25 8 25;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+.form-save-button:hover {
+    -fx-background-color: rgb(20, 169, 255, 0.8);
+}
+.form-cancel-button {
+    -fx-background-color: rgb(200, 70, 70, 0.2);
+    -fx-text-fill: rgb(200, 70, 70);
+    -fx-border-color: rgb(200, 70, 70, 0.3);
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 8 25 8 25;
+    -fx-cursor: hand;
+}
+.form-cancel-button:hover {
+    -fx-background-color: rgb(200, 70, 70, 0.4);
+}

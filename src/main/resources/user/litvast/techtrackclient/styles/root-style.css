@@ -1,0 +1,136 @@
+.background-pane {
+    -fx-background-color: linear-gradient(to top left, #4fbeff, #7b99ab, #314f61);
+}
+.side-menu-pane {
+    -fx-background-color: rgb(242, 242, 242, 0.5);
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(
+        gaussian,
+        rgb(0, 0, 0, 0.2),
+        2,
+        0.2,
+        0,
+        2
+    );
+}
+.main-pane {
+    -fx-background-color: rgb(242, 242, 242, 0.8);
+            -fx-background-radius: 10;
+            -fx-effect: dropshadow(
+                gaussian,
+                rgb(0, 0, 0, 0.2),
+                2,
+                0.2,
+                0,
+                2
+            );
+    -fx-background-border: 10;
+}
+.profile-menu-pane {
+    -fx-background-color: rgb(242, 242, 242, 0.6);
+    -fx-background-radius: 0 0 10px 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 2, 0.2, 0, 2);
+    -fx-alignment: CENTER_RIGHT;
+}
+.profile-menu-pane .label {
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-font-family: 'Calibri', sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.profile-menu-pane .user-name-label {
+    -fx-text-fill: #314f61;
+    -fx-font-size: 18px;
+}
+.profile-menu-pane .profile-action-label {
+    -fx-text-fill: rgb(79, 190, 255, 0.9);
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+.profile-menu-pane .profile-action-label:hover {
+    -fx-text-fill: #4fbeff;
+}
+.profile-menu-pane .profile-icon {
+    -fx-icon-color: rgb(41, 115, 158, 0.8);
+    -fx-icon-size: 28px;
+}
+.header-pane {
+    -fx-background-color: rgb(242, 242, 242, 0.5);
+    -fx-background-radius: 0 0 10px 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 2, 0.2, 0, 2);
+    -fx-alignment: CENTER_LEFT;
+}
+.header-pane .label {
+    -fx-text-fill: white;
+    -fx-font-family: 'Boncei Trial', 'Segoe UI', sans-serif;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 2, 0.5, 0, 1);
+}
+.profile-button {
+    -fx-background-color: rgb(79, 190, 255, 0.2);
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-font-family: 'Calibri', sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-border-color: rgb(62, 150, 201, 0.4);
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 2, 0.2, 0, 1);
+    -fx-transition: all 0.2s ease;
+}
+.profile-button:hover {
+    -fx-background-color: rgb(79, 190, 255, 0.4);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 4, 0.3, 0, 2);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+.profile-button:pressed {
+    -fx-background-color: rgb(41, 115, 158, 0.5);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+.profile-button .font-icon {
+    -fx-icon-color: rgb(41, 115, 158, 0.9);
+}
+.menu-button {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-text-fill: rgb(41, 115, 158, 0.9);
+    -fx-font-family: 'Calibri', sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 15 10 15;
+    -fx-graphic-text-gap: 12;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+    -fx-pref-width: 200;
+}
+.menu-button:hover {
+    -fx-background-color: rgb(79, 190, 255, 0.3);
+    -fx-text-fill: #314f61;
+}
+.menu-button:pressed {
+    -fx-background-color: rgb(79, 190, 255, 0.5);
+}
+.menu-button .font-icon {
+    -fx-icon-color: rgb(41, 115, 158, 0.8);
+}
+.menu-button:hover .font-icon {
+    -fx-icon-color: #314f61;
+}
+.logout-button {
+    -fx-text-fill: rgb(200, 70, 70, 0.8);
+}
+.logout-button .font-icon {
+    -fx-icon-color: rgb(200, 70, 70, 0.8);
+}
+.logout-button:hover {
+    -fx-background-color: rgba(200, 70, 70, 0.2);
+    -fx-text-fill: rgb(200, 70, 70);
+}
+.logout-button:hover .font-icon {
+    -fx-icon-color: rgb(200, 70, 70);
+}

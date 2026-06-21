@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user.litvast.techtrackclient.controller.MemorySupportDialogController"
+          hgap="10" vgap="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+    <columnConstraints>
+        <ColumnConstraints prefWidth="150" />
+        <ColumnConstraints prefWidth="200" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+        <RowConstraints minHeight="30" />
+    </rowConstraints>
+
+    <Label text="Тип памяти:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+    <ComboBox fx:id="typeCombo" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+    <Label text="Форм-фактор:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+    <ComboBox fx:id="formFactorCombo" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+    <Label text="Количество слотов:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+    <TextField fx:id="numberOfSlotsField" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+    <Label text="Макс. память (ГБ):" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+    <TextField fx:id="maxMemoryGbField" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+
+    <Label text="Макс. частота (МГц):" GridPane.rowIndex="4" GridPane.columnIndex="0" />
+    <TextField fx:id="maxFrequencyMHzField" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+
+    <Label text="Макс. каналов:" GridPane.rowIndex="5" GridPane.columnIndex="0" />
+    <TextField fx:id="maxMemoryChannelsField" GridPane.rowIndex="5" GridPane.columnIndex="1" />
+
+    <Label text="Поддержка ECC:" GridPane.rowIndex="6" GridPane.columnIndex="0" />
+    <CheckBox fx:id="eccSupportedCheck" GridPane.rowIndex="6" GridPane.columnIndex="1" />
+
+    <Label text="Поддержка non-ECC:" GridPane.rowIndex="7" GridPane.columnIndex="0" />
+    <CheckBox fx:id="nonEccSupportedCheck" GridPane.rowIndex="7" GridPane.columnIndex="1" />
+</GridPane>
